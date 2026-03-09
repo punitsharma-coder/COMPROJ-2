@@ -1,0 +1,44 @@
+<!--<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName= "aayush.controller.App">
+<App id = "idApp"></App>
+</mvc:View>-->
+
+
+<mvc:View
+ xmlns:mvc="sap.ui.core.mvc"
+ xmlns="sap.m"
+ controllerName="punit.controller.App">
+
+<App id="idApp">
+
+<pages>
+
+<Page id="homePage" title="Management System" >
+
+
+<VBox alignItems="Center">
+
+<Title text="Welcome to Ccentrik" 
+        level="H1" 
+        class="sapUiMediumMarginBottom sapUiDisplayLarge"
+        textAlign="Left"/>
+
+<Text text="Choose Any Option " level="H2" class="sapUiMediumMarginBottom"/>
+
+<Button text="Vendor Management"
+ press="onVendor"/>
+
+<Button text="Product Management"
+ press="onProduct"/>
+ 
+<Button text="Customer Management" 
+ press="onCustomer"/>
+
+</VBox>
+
+</Page>
+
+</pages>
+
+</App>
+
+</mvc:View>
